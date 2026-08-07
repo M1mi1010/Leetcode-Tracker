@@ -9,55 +9,21 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 
-/* ── THEMES ── */
-[data-theme="dark"] {
-  --bg:#0f0f0f;--surface:#1a1a1a;--surface2:#222;--border:#2a2a2a;--border2:#333;
-  --text:#e8e8e8;--muted:#666;--muted2:#888;
-  --accent:#7c6aff;--accent-dim:#7c6aff22;--accent-text:#fff;
-  --easy:#4ade80;--easy-dim:#4ade8018;--medium:#fbbf24;--medium-dim:#fbbf2418;
-  --hard:#f87171;--hard-dim:#f8717118;
-  --card-hover:#1e1e1e;--shadow:none;
-  --font:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace;
-  --radius:10px;--radius-lg:14px;--radius-sm:6px;
-}
-[data-theme="pastel"] {
-  --bg:#fdf6ff;--surface:#fff;--surface2:#f5eeff;--border:#e8d5f5;--border2:#d8bfee;
-  --text:#3d2b5e;--muted:#b89fd4;--muted2:#9a7fc0;
-  --accent:#a855f7;--accent-dim:#a855f718;--accent-text:#fff;
-  --easy:#22c55e;--easy-dim:#22c55e18;--medium:#f59e0b;--medium-dim:#f59e0b18;
-  --hard:#ef4444;--hard-dim:#ef444418;
-  --card-hover:#faf5ff;--shadow:0 2px 12px #a855f714;
-  --font:'Nunito',sans-serif;--font-mono:'JetBrains Mono',monospace;
-  --radius:14px;--radius-lg:20px;--radius-sm:8px;
-}
-[data-theme="bubbly"] {
-  --bg:#fff8f0;--surface:#fff;--surface2:#fff3e8;--border:#fde4c8;--border2:#fbd0a8;
-  --text:#3d1f00;--muted:#c9956a;--muted2:#b07d50;
-  --accent:#ff6b35;--accent-dim:#ff6b3518;--accent-text:#fff;
-  --easy:#10b981;--easy-dim:#10b98118;--medium:#f59e0b;--medium-dim:#f59e0b18;
-  --hard:#ef4444;--hard-dim:#ef444418;
-  --card-hover:#fffaf5;--shadow:0 3px 16px #ff6b3510;
-  --font:'Nunito',sans-serif;--font-mono:'JetBrains Mono',monospace;
-  --radius:16px;--radius-lg:24px;--radius-sm:10px;
-}
-[data-theme="minimal"] {
-  --bg:#f9f9f7;--surface:#fff;--surface2:#f3f3f0;--border:#e5e5e0;--border2:#d5d5ce;
-  --text:#1a1a18;--muted:#aaaaaa;--muted2:#888880;
-  --accent:#1a1a18;--accent-dim:#1a1a1810;--accent-text:#fff;
-  --easy:#16a34a;--easy-dim:#16a34a12;--medium:#ca8a04;--medium-dim:#ca8a0412;
-  --hard:#dc2626;--hard-dim:#dc262612;
-  --card-hover:#fafafa;--shadow:0 1px 4px #0000000a;
-  --font:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace;
-  --radius:8px;--radius-lg:12px;--radius-sm:4px;
-}
+[data-theme="dark"]{--bg:#0f0f0f;--surface:#1a1a1a;--surface2:#222;--border:#2a2a2a;--border2:#333;--text:#e8e8e8;--muted:#555;--muted2:#888;--accent:#7c6aff;--accent-dim:#7c6aff20;--accent-text:#fff;--easy:#4ade80;--easy-dim:#4ade8018;--medium:#fbbf24;--medium-dim:#fbbf2418;--hard:#f87171;--hard-dim:#f8717118;--card-hover:#1e1e1e;--shadow:none;--font:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace;--r:10px;--rl:14px;--rs:6px;}
+[data-theme="pastel"]{--bg:#fdf6ff;--surface:#fff;--surface2:#f5eeff;--border:#e8d5f5;--border2:#d8bfee;--text:#3d2b5e;--muted:#c4a8e0;--muted2:#9a7fc0;--accent:#a855f7;--accent-dim:#a855f718;--accent-text:#fff;--easy:#22c55e;--easy-dim:#22c55e18;--medium:#f59e0b;--medium-dim:#f59e0b18;--hard:#ef4444;--hard-dim:#ef444418;--card-hover:#faf5ff;--shadow:0 2px 12px #a855f714;--font:'Nunito',sans-serif;--font-mono:'JetBrains Mono',monospace;--r:14px;--rl:20px;--rs:8px;}
+[data-theme="bubbly"]{--bg:#fff8f0;--surface:#fff;--surface2:#fff3e8;--border:#fde4c8;--border2:#fbd0a8;--text:#3d1f00;--muted:#d4a87a;--muted2:#b07d50;--accent:#ff6b35;--accent-dim:#ff6b3518;--accent-text:#fff;--easy:#10b981;--easy-dim:#10b98118;--medium:#f59e0b;--medium-dim:#f59e0b18;--hard:#ef4444;--hard-dim:#ef444418;--card-hover:#fffaf5;--shadow:0 3px 16px #ff6b3510;--font:'Nunito',sans-serif;--font-mono:'JetBrains Mono',monospace;--r:16px;--rl:24px;--rs:10px;}
+[data-theme="minimal"]{--bg:#f9f9f7;--surface:#fff;--surface2:#f3f3f0;--border:#e5e5e0;--border2:#d5d5ce;--text:#1a1a18;--muted:#bbbbb5;--muted2:#888880;--accent:#1a1a18;--accent-dim:#1a1a1810;--accent-text:#fff;--easy:#16a34a;--easy-dim:#16a34a12;--medium:#ca8a04;--medium-dim:#ca8a0412;--hard:#dc2626;--hard-dim:#dc262612;--card-hover:#fafafa;--shadow:0 1px 4px #0000000a;--font:'Inter',sans-serif;--font-mono:'JetBrains Mono',monospace;--r:8px;--rl:12px;--rs:4px;}
+[data-theme="pink-light"]{--bg:#fff0f6;--surface:#fff;--surface2:#ffe4ef;--border:#ffc2d9;--border2:#ffaace;--text:#5c0a2e;--muted:#f4a0bf;--muted2:#d96090;--accent:#e91e8c;--accent-dim:#e91e8c18;--accent-text:#fff;--easy:#10b981;--easy-dim:#10b98118;--medium:#f59e0b;--medium-dim:#f59e0b18;--hard:#ef4444;--hard-dim:#ef444418;--card-hover:#fff5f9;--shadow:0 2px 14px #e91e8c10;--font:'Nunito',sans-serif;--font-mono:'JetBrains Mono',monospace;--r:14px;--rl:20px;--rs:8px;}
+[data-theme="pink-dark"]{--bg:#1a0a12;--surface:#26101a;--surface2:#311422;--border:#4a1a30;--border2:#5e2040;--text:#ffd6e8;--muted:#7a3a58;--muted2:#c070a0;--accent:#ff6eb4;--accent-dim:#ff6eb420;--accent-text:#1a0a12;--easy:#4ade80;--easy-dim:#4ade8018;--medium:#fbbf24;--medium-dim:#fbbf2418;--hard:#f87171;--hard-dim:#f8717118;--card-hover:#2c1220;--shadow:0 2px 16px #ff6eb410;--font:'Nunito',sans-serif;--font-mono:'JetBrains Mono',monospace;--r:14px;--rl:20px;--rs:8px;}
 
 body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:14px;min-height:100vh;line-height:1.5;transition:background 0.2s,color 0.2s;}
 
-/* ── HEADER ── */
-header{border-bottom:1px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--bg);z-index:100;}
-.logo{font-family:var(--font-mono);font-size:15px;font-weight:600;letter-spacing:-0.5px;}
+header{border-bottom:1px solid var(--border);padding:13px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--bg);z-index:100;}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:15px;font-weight:600;letter-spacing:-0.5px;}
 .logo span{color:var(--accent);}
-.header-right{display:flex;align-items:center;gap:16px;}
+.logo-icon{width:30px;height:30px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px var(--accent-dim);}
+.logo-icon svg{width:17px;height:17px;}
+.header-right{display:flex;align-items:center;gap:18px;}
 .stats-bar{display:flex;gap:20px;font-size:12px;color:var(--muted2);}
 .stats-bar b{color:var(--text);font-weight:600;}
 .theme-switcher{display:flex;gap:5px;align-items:center;}
@@ -68,13 +34,13 @@ header{border-bottom:1px solid var(--border);padding:14px 24px;display:flex;alig
 .theme-dot[data-t="pastel"]{background:linear-gradient(135deg,#fdf6ff 50%,#a855f7 50%);}
 .theme-dot[data-t="bubbly"]{background:linear-gradient(135deg,#fff8f0 50%,#ff6b35 50%);}
 .theme-dot[data-t="minimal"]{background:linear-gradient(135deg,#f9f9f7 50%,#1a1a18 50%);}
+.theme-dot[data-t="pink-light"]{background:linear-gradient(135deg,#fff0f6 50%,#e91e8c 50%);}
+.theme-dot[data-t="pink-dark"]{background:linear-gradient(135deg,#1a0a12 50%,#ff6eb4 50%);}
 
-/* ── LAYOUT ── */
-main{max-width:860px;margin:0 auto;padding:28px 24px;}
+main{max-width:880px;margin:0 auto;padding:28px 24px;}
 
-/* ── TABS ── */
-.tabs{display:flex;gap:4px;margin-bottom:24px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:4px;width:fit-content;}
-.tab{padding:7px 20px;border-radius:calc(var(--radius) - 2px);border:none;background:transparent;color:var(--muted2);cursor:pointer;font-family:var(--font);font-size:13px;font-weight:600;transition:all 0.15s;display:flex;align-items:center;gap:7px;}
+.tabs{display:flex;gap:4px;margin-bottom:24px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:4px;width:fit-content;}
+.tab{padding:7px 18px;border-radius:calc(var(--r) - 2px);border:none;background:transparent;color:var(--muted2);cursor:pointer;font-family:var(--font);font-size:13px;font-weight:600;transition:all 0.15s;display:flex;align-items:center;gap:7px;}
 .tab:hover{color:var(--text);}
 .tab.active{background:var(--accent);color:var(--accent-text);}
 .badge{font-size:10px;font-family:var(--font-mono);padding:1px 6px;border-radius:10px;font-weight:700;}
@@ -82,134 +48,143 @@ main{max-width:860px;margin:0 auto;padding:28px 24px;}
 .tab:not(.active) .badge{background:var(--accent-dim);color:var(--accent);}
 .tab:not(.active) .badge.due{background:var(--hard-dim);color:var(--hard);}
 
-/* ── CARDS ── */
-.problem-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;margin-bottom:10px;display:flex;align-items:flex-start;gap:16px;transition:all 0.15s;box-shadow:var(--shadow);}
+.problem-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:16px 18px;margin-bottom:10px;display:flex;align-items:flex-start;gap:16px;transition:all 0.15s;box-shadow:var(--shadow);}
 .problem-card:hover{background:var(--card-hover);border-color:var(--border2);}
-.due-card{border-color:var(--hard) !important;border-width:1.5px;}
+.due-card{border-color:var(--hard)!important;border-width:1.5px;}
 .card-left{flex:1;min-width:0;}
 .card-right{display:flex;flex-direction:column;align-items:flex-end;gap:10px;flex-shrink:0;}
 .card-title{font-weight:700;font-size:14px;margin-bottom:5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
-.card-num{font-family:var(--font-mono);font-size:11px;color:var(--muted);background:var(--surface2);padding:2px 6px;border-radius:4px;}
+.card-num{font-family:var(--font-mono);font-size:11px;color:var(--muted);background:var(--surface2);padding:2px 7px;border-radius:4px;}
 .card-meta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px;}
-.card-notes{font-size:12px;color:var(--muted2);margin-top:6px;padding:8px 10px;background:var(--surface2);border-radius:var(--radius-sm);border-left:2px solid var(--accent);}
+.card-notes{font-size:12px;color:var(--muted2);margin-top:7px;padding:8px 10px;background:var(--surface2);border-radius:var(--rs);border-left:2px solid var(--accent);}
 
-/* ── TAGS ── */
-.tag{font-size:11px;padding:3px 9px;border-radius:var(--radius-sm);font-weight:600;}
+.tag{font-size:11px;padding:3px 9px;border-radius:var(--rs);font-weight:600;}
 .tag-Easy{background:var(--easy-dim);color:var(--easy);}
 .tag-Medium{background:var(--medium-dim);color:var(--medium);}
 .tag-Hard{background:var(--hard-dim);color:var(--hard);}
 .tag-conf-1{background:var(--hard-dim);color:var(--hard);}
 .tag-conf-2{background:var(--medium-dim);color:var(--medium);}
 .tag-conf-3{background:var(--easy-dim);color:var(--easy);}
-.tag-topic{background:var(--accent-dim);color:var(--accent);border:1px solid var(--accent-dim);}
+.tag-topic{background:var(--accent-dim);color:var(--accent);}
 .tag-due{background:var(--hard-dim);color:var(--hard);}
 .tag-soon{background:var(--medium-dim);color:var(--medium);}
 .tag-ok{background:var(--easy-dim);color:var(--easy);}
+.tag-sched{background:var(--surface2);color:var(--muted2);border:1px solid var(--border2);}
 
-/* ── INTERVAL DOTS ── */
-.interval-dots{display:flex;gap:4px;align-items:center;}
+.interval-dots{display:flex;gap:4px;}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--border2);transition:background 0.2s;}
 .dot.done{background:var(--accent);}
 
-/* ── BUTTONS ── */
-.btn{padding:8px 16px;border-radius:var(--radius-sm);border:1.5px solid var(--border2);background:transparent;color:var(--text);cursor:pointer;font-family:var(--font);font-size:13px;font-weight:600;transition:all 0.15s;}
+.btn{padding:8px 16px;border-radius:var(--rs);border:1.5px solid var(--border2);background:transparent;color:var(--text);cursor:pointer;font-family:var(--font);font-size:13px;font-weight:600;transition:all 0.15s;}
 .btn:hover{border-color:var(--accent);color:var(--accent);}
 .btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-text);}
 .btn-primary:hover{opacity:0.88;color:var(--accent-text);}
-.btn-sm{padding:5px 11px;font-size:12px;border-radius:calc(var(--radius-sm) - 1px);}
+.btn-sm{padding:5px 11px;font-size:12px;}
 .btn-ghost{border-color:transparent;color:var(--muted2);}
 .btn-ghost:hover{border-color:var(--border2);color:var(--text);background:var(--surface2);}
+.btn-danger{border-color:var(--hard);color:var(--hard);}
+.btn-danger:hover{background:var(--hard-dim);}
 .del-btn{color:var(--muted);background:transparent;border:none;cursor:pointer;font-size:18px;padding:2px 6px;border-radius:4px;transition:color 0.15s;line-height:1;}
 .del-btn:hover{color:var(--hard);}
 
-/* ── SECTION LABEL ── */
 .section-label{font-family:var(--font-mono);font-size:10px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:8px;}
 .section-label::after{content:'';flex:1;height:1px;background:var(--border);}
 
-/* ── EMPTY ── */
-.due-empty{text-align:center;padding:56px 20px;color:var(--muted);}
+.due-empty{text-align:center;padding:52px 20px;}
 .due-empty .big{font-size:36px;margin-bottom:12px;}
 .due-empty p{font-size:15px;color:var(--muted2);margin-bottom:4px;font-weight:600;}
-.due-empty small{font-size:12px;}
+.due-empty small{font-size:12px;color:var(--muted);}
 .empty{text-align:center;padding:40px 20px;}
 .empty p{color:var(--muted2);margin-bottom:4px;}
 .empty small{font-size:12px;color:var(--muted);}
 
-/* ── MODAL ── */
-.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.55);display:flex;align-items:center;justify-content:center;z-index:200;padding:20px;}
-.modal{background:var(--surface);border:1px solid var(--border2);border-radius:var(--radius-lg);padding:26px;width:100%;max-width:500px;max-height:92vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,0.25);}
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;z-index:200;padding:20px;}
+.modal{background:var(--surface);border:1px solid var(--border2);border-radius:var(--rl);padding:26px;width:100%;max-width:520px;max-height:92vh;overflow-y:auto;box-shadow:0 24px 64px rgba(0,0,0,0.3);}
 .modal-title{font-size:16px;font-weight:700;margin-bottom:20px;}
 
-/* ── FORM ── */
 .form-grid{display:grid;grid-template-columns:80px 1fr 110px;gap:12px;margin-bottom:14px;}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px;}
 .form-full{margin-bottom:14px;}
 .form-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:6px;}
 label{display:block;font-size:11px;color:var(--muted2);margin-bottom:5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;font-family:var(--font-mono);}
-input[type=text],input[type=number],select,textarea{width:100%;background:var(--surface2);border:1.5px solid var(--border);border-radius:var(--radius-sm);color:var(--text);font-family:var(--font);font-size:13px;padding:9px 12px;outline:none;transition:border-color 0.15s;}
+input[type=text],input[type=number],select,textarea{width:100%;background:var(--surface2);border:1.5px solid var(--border);border-radius:var(--rs);color:var(--text);font-family:var(--font);font-size:13px;padding:9px 12px;outline:none;transition:border-color 0.15s;}
 input:focus,select:focus,textarea:focus{border-color:var(--accent);}
 textarea{resize:vertical;min-height:64px;}
 select option{background:var(--surface);}
 
-/* ── CONFIDENCE ── */
 .conf-group{display:flex;gap:6px;}
-.conf-btn{flex:1;padding:9px 4px;border-radius:var(--radius-sm);border:1.5px solid var(--border2);background:transparent;color:var(--muted2);cursor:pointer;font-size:12px;font-family:var(--font);font-weight:600;transition:all 0.15s;text-align:center;}
-.conf-btn:hover{color:var(--text);}
+.conf-btn{flex:1;padding:9px 4px;border-radius:var(--rs);border:1.5px solid var(--border2);background:transparent;color:var(--muted2);cursor:pointer;font-size:12px;font-family:var(--font);font-weight:600;transition:all 0.15s;text-align:center;}
 .conf-btn.sel-1{border-color:var(--hard);background:var(--hard-dim);color:var(--hard);}
 .conf-btn.sel-2{border-color:var(--medium);background:var(--medium-dim);color:var(--medium);}
 .conf-btn.sel-3{border-color:var(--easy);background:var(--easy-dim);color:var(--easy);}
 
-/* ── FILTERS ── */
+.sched-group{display:flex;gap:6px;flex-wrap:wrap;}
+.sched-btn{padding:7px 14px;border-radius:var(--rs);border:1.5px solid var(--border2);background:transparent;color:var(--muted2);cursor:pointer;font-size:12px;font-family:var(--font);font-weight:600;transition:all 0.15s;}
+.sched-btn:hover{border-color:var(--accent);color:var(--accent);}
+.sched-btn.sel{border-color:var(--accent);background:var(--accent-dim);color:var(--accent);}
+.sched-suggestion{font-size:11px;color:var(--accent);margin-top:6px;padding:6px 10px;background:var(--accent-dim);border-radius:var(--rs);display:flex;align-items:center;gap:6px;cursor:pointer;}
+
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;align-items:center;}
 .filter-btn{padding:5px 14px;border-radius:20px;border:1.5px solid var(--border2);background:transparent;color:var(--muted2);cursor:pointer;font-size:12px;font-family:var(--font);font-weight:600;transition:all 0.15s;}
 .filter-btn:hover{color:var(--text);}
 .filter-btn.active{background:var(--accent-dim);border-color:var(--accent);color:var(--accent);}
 .filter-search{margin-left:auto;width:200px;}
 
-/* ── SETTINGS PANEL ── */
-.settings-panel{background:var(--surface);border:1.5px solid var(--border2);border-radius:var(--radius-lg);padding:22px;margin-bottom:24px;}
-.settings-title{font-weight:700;font-size:14px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;}
-.interval-inputs{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end;}
-.interval-field{display:flex;flex-direction:column;gap:4px;}
-.interval-field label{font-size:10px;}
-.interval-field input{width:64px;text-align:center;}
-.interval-actions{display:flex;gap:8px;margin-top:14px;}
-.add-interval-btn{font-size:12px;padding:5px 12px;}
-.remove-interval-btn{background:transparent;border:none;color:var(--muted);cursor:pointer;font-size:16px;padding:0 4px;transition:color 0.15s;}
-.remove-interval-btn:hover{color:var(--hard);}
-
-/* ── TOP BAR ── */
+.settings-panel{background:var(--surface);border:1.5px solid var(--border2);border-radius:var(--rl);padding:22px;margin-bottom:18px;box-shadow:var(--shadow);}
+.settings-title{font-weight:700;font-size:14px;margin-bottom:4px;}
+.settings-sub{font-size:12px;color:var(--muted2);margin-bottom:16px;}
+.schedule-list{display:flex;flex-direction:column;gap:10px;}
+.schedule-item{background:var(--surface2);border:1px solid var(--border);border-radius:var(--r);padding:14px 16px;}
+.schedule-header{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.schedule-name-input{flex:1;font-weight:600;}
+.schedule-intervals-row{display:flex;gap:6px;align-items:center;flex-wrap:wrap;}
+.iv-pill{display:flex;align-items:center;gap:3px;}
+.iv-pill input{width:52px;text-align:center;font-size:12px;padding:5px 6px;}
+.iv-pill .rm{background:transparent;border:none;color:var(--muted);cursor:pointer;font-size:14px;padding:0 2px;transition:color 0.15s;}
+.iv-pill .rm:hover{color:var(--hard);}
+.add-stage-btn{font-size:11px;padding:4px 10px;color:var(--accent);border-color:var(--accent-dim);background:var(--accent-dim);}
+.add-stage-btn:hover{background:var(--accent);color:var(--accent-text);}
+.schedule-color{width:24px;height:24px;border-radius:50%;cursor:pointer;flex-shrink:0;border:2px solid var(--border2);}
+.color-opts{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap;}
+.color-swatch{width:20px;height:20px;border-radius:50%;cursor:pointer;border:2px solid transparent;transition:all 0.15s;}
+.color-swatch:hover,.color-swatch.sel{border-color:var(--text);transform:scale(1.1);}
+.new-schedule-btn{width:100%;padding:10px;border-radius:var(--r);border:1.5px dashed var(--border2);background:transparent;color:var(--muted2);cursor:pointer;font-family:var(--font);font-size:13px;font-weight:600;transition:all 0.15s;}
+.new-schedule-btn:hover{border-color:var(--accent);color:var(--accent);}
 .top-bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;}
-.log-btn-wrap{}
 
-/* ── MISC ── */
 .hidden{display:none!important;}
 ::-webkit-scrollbar{width:5px;}
 ::-webkit-scrollbar-track{background:transparent;}
 ::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px;}
-
-@media(max-width:600px){
-  main{padding:16px;}
-  .form-grid{grid-template-columns:1fr 1fr;}
-  .stats-bar{display:none;}
-  header{padding:12px 16px;}
-}
+@media(max-width:600px){main{padding:16px;}header{padding:12px 16px;}.stats-bar{display:none;}.form-grid{grid-template-columns:1fr 1fr;}}
 </style>
 </head>
 <body data-theme="dark">
+
 <header>
-  <div class="logo">lc<span>tracker</span></div>
+  <div class="logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 3L4 7.5V16.5L12 21L20 16.5V7.5L12 3Z" stroke="white" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M8 10L12 12.5L16 10" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M12 12.5V17" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    lc<span>tracker</span>
+  </div>
   <div class="header-right">
     <div class="stats-bar">
       <span><b id="stat-total">0</b> solved</span>
       <span><b id="stat-due">0</b> due</span>
-      <span><b id="stat-streak">0</b>🔥</span>
+      <span><b id="stat-streak">0</b> 🔥</span>
     </div>
-    <div class="theme-switcher" title="Switch theme">
-      <div class="theme-dot active" data-t="dark" onclick="setTheme('dark')" title="Dark"></div>
-      <div class="theme-dot" data-t="pastel" onclick="setTheme('pastel')" title="Pastel"></div>
-      <div class="theme-dot" data-t="bubbly" onclick="setTheme('bubbly')" title="Bubbly"></div>
-      <div class="theme-dot" data-t="minimal" onclick="setTheme('minimal')" title="Minimal"></div>
+    <div class="theme-switcher">
+      <div class="theme-dot active" data-t="dark"       onclick="setTheme('dark')"       title="Dark"></div>
+      <div class="theme-dot"        data-t="pastel"     onclick="setTheme('pastel')"     title="Purple Pastel"></div>
+      <div class="theme-dot"        data-t="bubbly"     onclick="setTheme('bubbly')"     title="Bubbly"></div>
+      <div class="theme-dot"        data-t="minimal"    onclick="setTheme('minimal')"    title="Minimal"></div>
+      <div class="theme-dot"        data-t="pink-light" onclick="setTheme('pink-light')" title="Pink Light"></div>
+      <div class="theme-dot"        data-t="pink-dark"  onclick="setTheme('pink-dark')"  title="Pink Dark"></div>
     </div>
   </div>
 </header>
@@ -221,7 +196,7 @@ select option{background:var(--surface);}
     <button class="tab" onclick="switchTab('settings')">Settings</button>
   </div>
 
-  <!-- REVIEW TAB -->
+  <!-- REVIEW -->
   <div id="tab-review">
     <div class="top-bar">
       <div></div>
@@ -230,12 +205,12 @@ select option{background:var(--surface);}
     <div class="section-label">Due for review</div>
     <div id="due-list"></div>
     <div style="margin-top:28px">
-      <div class="section-label">Coming up (next 3 days)</div>
+      <div class="section-label">Coming up — next 3 days</div>
       <div id="soon-list"></div>
     </div>
   </div>
 
-  <!-- HISTORY TAB -->
+  <!-- HISTORY -->
   <div id="tab-history" class="hidden">
     <div class="top-bar">
       <div class="filters">
@@ -245,32 +220,30 @@ select option{background:var(--surface);}
         <button class="filter-btn" onclick="setFilter('Hard',this)">Hard</button>
         <input type="text" class="filter-search" placeholder="Search…" oninput="renderHistory()" id="search-input">
       </div>
-      <button class="btn btn-primary" style="flex-shrink:0" onclick="openAddModal()">+ Log problem</button>
+      <button class="btn btn-primary" style="flex-shrink:0;margin-left:12px" onclick="openAddModal()">+ Log problem</button>
     </div>
     <div id="history-list"></div>
   </div>
 
-  <!-- SETTINGS TAB -->
+  <!-- SETTINGS -->
   <div id="tab-settings" class="hidden">
     <div class="settings-panel">
-      <div class="settings-title">
-        Spaced repetition intervals
-        <span style="font-size:12px;color:var(--muted);font-weight:400">Days between each review stage</span>
+      <div class="settings-title">Review schedules</div>
+      <div class="settings-sub">Create named schedules with custom intervals. Confidence auto-suggests one when you log a problem, but you can always override.</div>
+      <div class="schedule-list" id="schedule-list"></div>
+      <button class="new-schedule-btn" onclick="addSchedule()" style="margin-top:12px">+ New schedule</button>
+      <div style="display:flex;justify-content:flex-end;margin-top:14px">
+        <button class="btn btn-primary btn-sm" onclick="saveSchedules()">Save schedules</button>
       </div>
-      <div class="interval-inputs" id="interval-inputs"></div>
-      <div class="interval-actions">
-        <button class="btn btn-sm btn-ghost add-interval-btn" onclick="addInterval()">+ Add stage</button>
-        <button class="btn btn-sm btn-primary" onclick="saveIntervals()">Save intervals</button>
-      </div>
-      <div id="interval-saved" class="hidden" style="margin-top:10px;font-size:12px;color:var(--easy);">✓ Saved!</div>
+      <div id="sched-saved" class="hidden" style="margin-top:8px;font-size:12px;color:var(--easy);text-align:right">✓ Saved!</div>
     </div>
-
     <div class="settings-panel">
       <div class="settings-title">Data</div>
+      <div class="settings-sub">Export saves everything (problems + schedules) to a JSON file. Import it back on any device. localStorage keeps data between sessions on the same browser.</div>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <button class="btn btn-sm" onclick="exportData()">Export JSON</button>
         <button class="btn btn-sm" onclick="importData()">Import JSON</button>
-        <button class="btn btn-sm" style="color:var(--hard);border-color:var(--hard)" onclick="clearData()">Clear all data</button>
+        <button class="btn btn-sm btn-danger" onclick="clearData()">Clear all data</button>
       </div>
     </div>
   </div>
@@ -286,7 +259,7 @@ select option{background:var(--surface);}
       <div><label>Difficulty</label>
         <select id="f-diff">
           <option value="Easy">Easy</option>
-          <option value="Medium">Medium</option>
+          <option value="Medium" selected>Medium</option>
           <option value="Hard">Hard</option>
         </select>
       </div>
@@ -304,6 +277,11 @@ select option{background:var(--surface);}
       </div>
     </div>
     <div class="form-full">
+      <label>Review schedule</label>
+      <div class="sched-group" id="sched-picker"></div>
+      <div class="sched-suggestion hidden" id="sched-suggestion">💡 <span id="sched-suggestion-text"></span></div>
+    </div>
+    <div class="form-full">
       <label>Notes / mistakes</label>
       <textarea id="f-notes" placeholder="Key insight, what tripped you up…"></textarea>
     </div>
@@ -315,16 +293,27 @@ select option{background:var(--surface);}
 </div>
 
 <script>
-// ── STATE ──
-let problems = JSON.parse(localStorage.getItem('lc-problems') || '[]');
-let intervals = JSON.parse(localStorage.getItem('lc-intervals') || '[1,3,7,14,30]');
-let currentTheme = localStorage.getItem('lc-theme') || 'dark';
-let editId = null;
-let selectedConf = 0;
-let diffFilter = 'all';
-let activeTab = 'review';
+let problems  = JSON.parse(localStorage.getItem('lc-problems')  || '[]');
+let schedules = JSON.parse(localStorage.getItem('lc-schedules') || 'null') || [
+  {id:'aggressive', name:'Aggressive', intervals:[1,2,4,8,16],    color:'#f87171'},
+  {id:'normal',     name:'Normal',     intervals:[1,3,7,14,30],   color:'#7c6aff'},
+  {id:'relaxed',    name:'Relaxed',    intervals:[3,7,21,60,90],  color:'#4ade80'},
+];
+let currentTheme   = localStorage.getItem('lc-theme') || 'dark';
+let editId         = null;
+let selectedConf   = 0;
+let selectedSchedId = '';
+let diffFilter     = 'all';
+let activeTab      = 'review';
 
-// ── THEME ──
+const CONF_LABELS = {1:'😰 Struggled',2:'🤔 Okay',3:'✅ Got it'};
+const CONF_SCHED  = {1:'aggressive', 2:'normal', 3:'relaxed'};
+const COLORS = ['#f87171','#fb923c','#fbbf24','#4ade80','#34d399','#60a5fa','#7c6aff','#a855f7','#f472b6','#e91e8c','#ff6eb4','#94a3b8'];
+
+function save()      { localStorage.setItem('lc-problems',  JSON.stringify(problems));  }
+function saveSched() { localStorage.setItem('lc-schedules', JSON.stringify(schedules)); }
+
+// THEME
 function setTheme(t) {
   currentTheme = t;
   document.body.setAttribute('data-theme', t);
@@ -333,89 +322,87 @@ function setTheme(t) {
 }
 setTheme(currentTheme);
 
-// ── UTILS ──
-function save() { localStorage.setItem('lc-problems', JSON.stringify(problems)); }
-function today() { const d = new Date(); d.setHours(0,0,0,0); return d; }
-function parseDate(s) { const d = new Date(s); d.setHours(0,0,0,0); return d; }
+// UTILS
+function today()       { const d = new Date(); d.setHours(0,0,0,0); return d; }
+function parseDate(s)  { const d = new Date(s); d.setHours(0,0,0,0); return d; }
 function formatDate(d) { return d.toISOString().split('T')[0]; }
-function daysDiff(a, b) { return Math.round((b - a) / 86400000); }
+function daysDiff(a,b) { return Math.round((b-a)/86400000); }
+function getSchedule(id) { return schedules.find(s=>s.id===id) || schedules[1] || schedules[0]; }
 
 function getNextReview(p) {
-  const stage = p.stage || 0;
-  const interval = intervals[Math.min(stage, intervals.length - 1)];
-  const last = parseDate(p.lastReviewed || p.dateSolved);
-  const next = new Date(last); next.setDate(next.getDate() + interval);
+  const sched    = getSchedule(p.scheduleId);
+  const stage    = p.stage || 0;
+  const interval = sched.intervals[Math.min(stage, sched.intervals.length-1)];
+  const last     = parseDate(p.lastReviewed || p.dateSolved);
+  const next     = new Date(last);
+  next.setDate(next.getDate() + interval);
   return next;
 }
-function isDue(p) { return getNextReview(p) <= today(); }
+function isDue(p)  { return getNextReview(p) <= today(); }
 function isSoon(p) { const d = daysDiff(today(), getNextReview(p)); return d > 0 && d <= 3; }
 
-// ── STATS ──
-function getStats() {
-  const total = problems.length;
-  const due = problems.filter(isDue).length;
-  const days = new Set(problems.map(p => p.dateSolved));
-  let streak = 0;
-  const d = new Date(); d.setHours(0,0,0,0);
-  while (days.has(formatDate(d))) { streak++; d.setDate(d.getDate()-1); }
-  return { total, due, streak };
-}
+// STATS
 function updateStats() {
-  const { total, due, streak } = getStats();
-  document.getElementById('stat-total').textContent = total;
-  document.getElementById('stat-due').textContent = due;
+  const total = problems.length;
+  const due   = problems.filter(isDue).length;
+  const days  = new Set(problems.map(p => p.dateSolved));
+  let streak  = 0;
+  const d     = new Date(); d.setHours(0,0,0,0);
+  while (days.has(formatDate(d))) { streak++; d.setDate(d.getDate()-1); }
+  document.getElementById('stat-total').textContent  = total;
+  document.getElementById('stat-due').textContent    = due;
   document.getElementById('stat-streak').textContent = streak;
-  document.getElementById('due-badge').textContent = due;
+  document.getElementById('due-badge').textContent   = due;
   document.getElementById('total-badge').textContent = total;
 }
 
-// ── TABS ──
+// TABS
 function switchTab(tab) {
   activeTab = tab;
-  ['review','history','settings'].forEach(t => {
-    document.getElementById('tab-'+t).classList.toggle('hidden', t !== tab);
-  });
-  document.querySelectorAll('.tab').forEach((t,i) => {
-    t.classList.toggle('active', ['review','history','settings'][i] === tab);
-  });
-  if (tab === 'history') renderHistory();
-  else if (tab === 'review') renderReview();
-  else if (tab === 'settings') renderIntervalInputs();
+  ['review','history','settings'].forEach(t =>
+    document.getElementById('tab-'+t).classList.toggle('hidden', t !== tab));
+  document.querySelectorAll('.tab').forEach((t,i) =>
+    t.classList.toggle('active', ['review','history','settings'][i] === tab));
+  if (tab==='history') renderHistory();
+  else if (tab==='review') renderReview();
+  else renderSettingsSchedules();
 }
 
-// ── CARD HTML ──
-const CONF_LABELS = {1:'😰 Struggled',2:'🤔 Okay',3:'✅ Got it'};
-
+// CARD
 function problemCard(p, showDueBtn) {
-  const next = getNextReview(p);
+  const sched    = getSchedule(p.scheduleId);
+  const next     = getNextReview(p);
+  const due      = isDue(p);
   const diffDays = daysDiff(today(), next);
-  const due = isDue(p);
-  let reviewTag = '';
-  if (due) reviewTag = `<span class="tag tag-due">Due now</span>`;
-  else if (isSoon(p)) reviewTag = `<span class="tag tag-soon">In ${diffDays}d</span>`;
-  else reviewTag = `<span class="tag tag-ok">Next ${formatDate(next)}</span>`;
+  const reviewTag = due
+    ? `<span class="tag tag-due">Due now</span>`
+    : isSoon(p)
+      ? `<span class="tag tag-soon">In ${diffDays}d</span>`
+      : `<span class="tag tag-ok">Next ${formatDate(next)}</span>`;
 
-  const dots = intervals.map((_,i) =>
-    `<div class="dot ${i < (p.stage||0) ? 'done' : ''}"></div>`).join('');
+  const dots = Array.from({length: sched.intervals.length}, (_,i) =>
+    `<div class="dot ${i<(p.stage||0)?'done':''}" style="${i<(p.stage||0)?`background:${sched.color}`:''}"></div>`
+  ).join('');
 
-  return `<div class="problem-card ${due && showDueBtn ? 'due-card' : ''}">
+  return `<div class="problem-card ${due&&showDueBtn?'due-card':''}">
     <div class="card-left">
       <div class="card-title">
-        ${p.num ? `<span class="card-num">#${p.num}</span>` : ''}
+        ${p.num?`<span class="card-num">#${p.num}</span>`:''}
         ${p.name}
       </div>
       <div class="card-meta">
         <span class="tag tag-${p.difficulty}">${p.difficulty}</span>
-        ${p.topic ? `<span class="tag tag-topic">${p.topic}</span>` : ''}
-        ${p.confidence ? `<span class="tag tag-conf-${p.confidence}">${CONF_LABELS[p.confidence]}</span>` : ''}
+        ${p.topic?`<span class="tag tag-topic">${p.topic}</span>`:''}
+        ${p.confidence?`<span class="tag tag-conf-${p.confidence}">${CONF_LABELS[p.confidence]}</span>`:''}
+        <span class="tag tag-sched" style="border-color:${sched.color}44;color:${sched.color}">${sched.name}</span>
         ${reviewTag}
       </div>
-      ${p.notes ? `<div class="card-notes">${p.notes}</div>` : ''}
+      ${p.notes?`<div class="card-notes">${p.notes}</div>`:''}
     </div>
     <div class="card-right">
       <div class="interval-dots">${dots}</div>
       <div style="display:flex;gap:6px;align-items:center">
-        ${due && showDueBtn ? `<button class="btn btn-sm btn-primary" onclick="markReviewed('${p.id}')">Done ✓</button>` : ''}
+        ${due&&showDueBtn?`<button class="btn btn-sm btn-primary" onclick="markReviewed('${p.id}')">Done ✓</button>`:''}
         <button class="btn btn-sm btn-ghost" onclick="openEditModal('${p.id}')">Edit</button>
         <button class="del-btn" onclick="deleteProblem('${p.id}')">×</button>
       </div>
@@ -423,172 +410,228 @@ function problemCard(p, showDueBtn) {
   </div>`;
 }
 
-// ── RENDER ──
+// RENDER
 function renderReview() {
-  const due = problems.filter(isDue).sort((a,b) => getNextReview(a)-getNextReview(b));
-  const soon = problems.filter(isSoon).sort((a,b) => getNextReview(a)-getNextReview(b));
+  const due  = problems.filter(isDue).sort((a,b)=>getNextReview(a)-getNextReview(b));
+  const soon = problems.filter(isSoon).sort((a,b)=>getNextReview(a)-getNextReview(b));
   document.getElementById('due-list').innerHTML = due.length
-    ? due.map(p => problemCard(p, true)).join('')
-    : `<div class="due-empty"><div class="big">🎉</div><p>All caught up!</p><small>Nothing due right now — keep grinding</small></div>`;
+    ? due.map(p=>problemCard(p,true)).join('')
+    : `<div class="due-empty"><div class="big">🎉</div><p>All caught up!</p><small>Nothing due — go grind some new problems</small></div>`;
   document.getElementById('soon-list').innerHTML = soon.length
-    ? soon.map(p => problemCard(p, false)).join('')
+    ? soon.map(p=>problemCard(p,false)).join('')
     : `<div style="color:var(--muted);font-size:13px;padding:10px 0">Nothing coming up in the next 3 days.</div>`;
 }
 
 function renderHistory() {
-  const q = (document.getElementById('search-input')?.value || '').toLowerCase();
-  let list = problems.filter(p => {
-    const md = diffFilter === 'all' || p.difficulty === diffFilter;
-    const ms = !q || p.name.toLowerCase().includes(q) || (p.topic||'').toLowerCase().includes(q) || String(p.num).includes(q);
-    return md && ms;
-  }).sort((a,b) => new Date(b.dateSolved)-new Date(a.dateSolved));
+  const q = (document.getElementById('search-input')?.value||'').toLowerCase();
+  const list = problems.filter(p=>{
+    const md = diffFilter==='all'||p.difficulty===diffFilter;
+    const ms = !q||p.name.toLowerCase().includes(q)||(p.topic||'').toLowerCase().includes(q)||String(p.num).includes(q);
+    return md&&ms;
+  }).sort((a,b)=>new Date(b.dateSolved)-new Date(a.dateSolved));
   document.getElementById('history-list').innerHTML = list.length
-    ? list.map(p => problemCard(p, false)).join('')
+    ? list.map(p=>problemCard(p,false)).join('')
     : `<div class="empty"><p>No problems found</p><small>Try a different filter</small></div>`;
 }
 
 function setFilter(f, btn) {
   diffFilter = f;
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
   renderHistory();
 }
 
-// ── INTERVALS ──
-function renderIntervalInputs() {
-  const wrap = document.getElementById('interval-inputs');
-  wrap.innerHTML = intervals.map((v,i) => `
-    <div class="interval-field">
-      <label>Stage ${i+1}</label>
-      <div style="display:flex;align-items:center;gap:3px">
-        <input type="number" min="1" value="${v}" id="iv-${i}" style="width:64px;text-align:center">
-        <button class="remove-interval-btn" onclick="removeInterval(${i})" title="Remove">×</button>
-      </div>
-    </div>
-  `).join('') + `<div class="interval-field"><label style="opacity:0">unit</label><span style="color:var(--muted);font-size:12px;padding-bottom:9px">days</span></div>`;
+// MODAL
+function buildSchedPicker(selId) {
+  document.getElementById('sched-picker').innerHTML = schedules.map(s =>
+    `<button class="sched-btn ${selId===s.id?'sel':''}" data-sid="${s.id}" onclick="selectSched('${s.id}')"
+      style="${selId===s.id?`border-color:${s.color};background:${s.color}22;color:${s.color}`:''}">
+      <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${s.color};margin-right:5px;vertical-align:middle"></span>
+      ${s.name} <span style="opacity:0.55;font-size:10px;margin-left:2px">[${s.intervals.join(',')}]</span>
+    </button>`
+  ).join('');
 }
 
-function addInterval() {
-  const last = intervals[intervals.length-1] || 7;
-  intervals.push(last * 2);
-  renderIntervalInputs();
+function selectSched(id) {
+  selectedSchedId = id;
+  buildSchedPicker(id);
+  document.getElementById('sched-suggestion').classList.add('hidden');
 }
 
-function removeInterval(i) {
-  if (intervals.length <= 1) return;
-  intervals.splice(i, 1);
-  renderIntervalInputs();
-}
-
-function saveIntervals() {
-  const newIntervals = [];
-  let valid = true;
-  intervals.forEach((_,i) => {
-    const v = parseInt(document.getElementById('iv-'+i)?.value);
-    if (!v || v < 1) { valid = false; return; }
-    newIntervals.push(v);
+function selectConf(c) {
+  selectedConf = c;
+  document.querySelectorAll('.conf-btn').forEach(b=>{
+    b.className='conf-btn';
+    if (parseInt(b.dataset.conf)===c) b.classList.add(`sel-${c}`);
   });
-  if (!valid) { alert('All intervals must be positive numbers'); return; }
-  intervals = newIntervals;
-  localStorage.setItem('lc-intervals', JSON.stringify(intervals));
-  const saved = document.getElementById('interval-saved');
-  saved.classList.remove('hidden');
-  setTimeout(() => saved.classList.add('hidden'), 2000);
+  const sugId = CONF_SCHED[c];
+  const sug   = schedules.find(s=>s.id===sugId) || schedules[1] || schedules[0];
+  if (sug) {
+    const el = document.getElementById('sched-suggestion');
+    document.getElementById('sched-suggestion-text').textContent =
+      `Suggested: ${sug.name} [${sug.intervals.join(', ')} days] — click to apply`;
+    el.classList.remove('hidden');
+    el.onclick = ()=>{ selectSched(sug.id); el.classList.add('hidden'); };
+    if (!selectedSchedId) selectSched(sug.id);
+  }
 }
 
-// ── MODAL ──
 function openAddModal() {
-  editId = null; selectedConf = 0;
-  document.getElementById('modal-title').textContent = 'Log problem';
-  document.getElementById('f-num').value = '';
-  document.getElementById('f-name').value = '';
-  document.getElementById('f-diff').value = 'Easy';
-  document.getElementById('f-topic').value = '';
-  document.getElementById('f-date').value = formatDate(today());
-  document.getElementById('f-notes').value = '';
-  document.querySelectorAll('.conf-btn').forEach(b => b.className = 'conf-btn');
+  editId=null; selectedConf=0; selectedSchedId=schedules[1]?.id||schedules[0]?.id||'';
+  document.getElementById('modal-title').textContent='Log problem';
+  ['f-num','f-name','f-topic','f-notes'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('f-diff').value='Medium';
+  document.getElementById('f-date').value=formatDate(today());
+  document.querySelectorAll('.conf-btn').forEach(b=>b.className='conf-btn');
+  document.getElementById('sched-suggestion').classList.add('hidden');
+  buildSchedPicker(selectedSchedId);
   document.getElementById('modal').classList.remove('hidden');
 }
 
 function openEditModal(id) {
-  const p = problems.find(x => x.id === id); if (!p) return;
-  editId = id; selectedConf = p.confidence || 0;
-  document.getElementById('modal-title').textContent = 'Edit problem';
-  document.getElementById('f-num').value = p.num || '';
-  document.getElementById('f-name').value = p.name;
-  document.getElementById('f-diff').value = p.difficulty;
-  document.getElementById('f-topic').value = p.topic || '';
-  document.getElementById('f-date').value = p.dateSolved;
-  document.getElementById('f-notes').value = p.notes || '';
-  document.querySelectorAll('.conf-btn').forEach(b => {
-    b.className = 'conf-btn';
-    if (parseInt(b.dataset.conf) === selectedConf) b.classList.add(`sel-${selectedConf}`);
+  const p=problems.find(x=>x.id===id); if(!p) return;
+  editId=id; selectedConf=p.confidence||0; selectedSchedId=p.scheduleId||schedules[0]?.id;
+  document.getElementById('modal-title').textContent='Edit problem';
+  document.getElementById('f-num').value=p.num||'';
+  document.getElementById('f-name').value=p.name;
+  document.getElementById('f-diff').value=p.difficulty;
+  document.getElementById('f-topic').value=p.topic||'';
+  document.getElementById('f-date').value=p.dateSolved;
+  document.getElementById('f-notes').value=p.notes||'';
+  document.querySelectorAll('.conf-btn').forEach(b=>{
+    b.className='conf-btn';
+    if (parseInt(b.dataset.conf)===selectedConf) b.classList.add(`sel-${selectedConf}`);
   });
+  document.getElementById('sched-suggestion').classList.add('hidden');
+  buildSchedPicker(selectedSchedId);
   document.getElementById('modal').classList.remove('hidden');
 }
 
 function closeModal() { document.getElementById('modal').classList.add('hidden'); }
 
-function selectConf(c) {
-  selectedConf = c;
-  document.querySelectorAll('.conf-btn').forEach(b => {
-    b.className = 'conf-btn';
-    if (parseInt(b.dataset.conf) === c) b.classList.add(`sel-${c}`);
-  });
-}
-
 function saveEntry() {
-  const name = document.getElementById('f-name').value.trim();
+  const name=document.getElementById('f-name').value.trim();
   if (!name) { alert('Please enter a problem name'); return; }
-  const entry = {
-    id: editId || Date.now().toString(),
-    num: document.getElementById('f-num').value || '',
+  if (!selectedSchedId) { alert('Please select a review schedule'); return; }
+  const entry={
+    id: editId||Date.now().toString(),
+    num: document.getElementById('f-num').value||'',
     name,
     difficulty: document.getElementById('f-diff').value,
     topic: document.getElementById('f-topic').value.trim(),
-    dateSolved: document.getElementById('f-date').value || formatDate(today()),
-    lastReviewed: document.getElementById('f-date').value || formatDate(today()),
+    dateSolved: document.getElementById('f-date').value||formatDate(today()),
+    lastReviewed: document.getElementById('f-date').value||formatDate(today()),
     notes: document.getElementById('f-notes').value.trim(),
     confidence: selectedConf,
-    stage: editId ? (problems.find(x => x.id === editId)?.stage || 0) : 0,
+    scheduleId: selectedSchedId,
+    stage: editId?(problems.find(x=>x.id===editId)?.stage||0):0,
   };
-  if (editId) { const i = problems.findIndex(x => x.id === editId); problems[i] = {...problems[i],...entry}; }
+  if (editId) { const i=problems.findIndex(x=>x.id===editId); problems[i]={...problems[i],...entry}; }
   else problems.push(entry);
   save(); closeModal(); updateStats();
-  if (activeTab === 'review') renderReview(); else renderHistory();
+  if (activeTab==='review') renderReview(); else renderHistory();
 }
 
 function markReviewed(id) {
-  const p = problems.find(x => x.id === id); if (!p) return;
-  p.lastReviewed = formatDate(today());
-  p.stage = Math.min((p.stage||0)+1, intervals.length-1);
+  const p=problems.find(x=>x.id===id); if(!p) return;
+  const sched=getSchedule(p.scheduleId);
+  p.lastReviewed=formatDate(today());
+  p.stage=Math.min((p.stage||0)+1, sched.intervals.length-1);
   save(); updateStats(); renderReview();
 }
 
 function deleteProblem(id) {
   if (!confirm('Delete this problem?')) return;
-  problems = problems.filter(x => x.id !== id);
+  problems=problems.filter(x=>x.id!==id);
   save(); updateStats();
-  if (activeTab === 'review') renderReview(); else renderHistory();
+  if (activeTab==='review') renderReview(); else renderHistory();
 }
 
-// ── DATA ──
+// SETTINGS
+function renderSettingsSchedules() {
+  document.getElementById('schedule-list').innerHTML = schedules.map(s=>`
+    <div class="schedule-item">
+      <div class="schedule-header">
+        <div class="schedule-color" style="background:${s.color}" onclick="toggleColorPicker('${s.id}')"></div>
+        <input class="schedule-name-input btn" type="text" value="${s.name}" id="sn-${s.id}" placeholder="Schedule name" style="border-color:${s.color}44">
+        ${schedules.length>1?`<button class="del-btn" onclick="removeSchedule('${s.id}')">×</button>`:''}
+      </div>
+      <div id="cp-${s.id}" class="color-opts hidden">
+        ${COLORS.map(c=>`<div class="color-swatch ${c===s.color?'sel':''}" style="background:${c}" onclick="setSchedColor('${s.id}','${c}')"></div>`).join('')}
+      </div>
+      <div class="schedule-intervals-row" id="ivrow-${s.id}">
+        ${s.intervals.map((v,i)=>`
+          <div class="iv-pill">
+            <input type="number" min="1" value="${v}" id="iv-${s.id}-${i}" style="border-color:${s.color}44">
+            <button class="rm" onclick="removeStage('${s.id}',${i})">×</button>
+          </div>`).join('')}
+        <button class="btn btn-sm add-stage-btn" onclick="addStage('${s.id}')">+ stage</button>
+        <span style="font-size:11px;color:var(--muted)">days</span>
+      </div>
+    </div>`).join('');
+}
+
+function toggleColorPicker(id) { document.getElementById('cp-'+id).classList.toggle('hidden'); }
+
+function setSchedColor(id, color) {
+  const s=schedules.find(x=>x.id===id); if(!s) return;
+  s.color=color; renderSettingsSchedules();
+}
+
+function addStage(sid) {
+  const s=schedules.find(x=>x.id===sid); if(!s) return;
+  s.intervals.push(Math.min((s.intervals[s.intervals.length-1]||7)*2, 365));
+  renderSettingsSchedules();
+}
+
+function removeStage(sid, idx) {
+  const s=schedules.find(x=>x.id===sid); if(!s||s.intervals.length<=1) return;
+  s.intervals.splice(idx,1); renderSettingsSchedules();
+}
+
+function removeSchedule(id) {
+  if (schedules.length<=1) return;
+  if (!confirm('Remove this schedule?')) return;
+  schedules=schedules.filter(s=>s.id!==id); renderSettingsSchedules();
+}
+
+function addSchedule() {
+  const id='sched-'+Date.now();
+  schedules.push({id, name:'New Schedule', intervals:[1,3,7,14,30], color:COLORS[schedules.length%COLORS.length]});
+  renderSettingsSchedules();
+}
+
+function saveSchedules() {
+  schedules.forEach(s=>{
+    const n=document.getElementById('sn-'+s.id);
+    if (n) s.name=n.value.trim()||s.name;
+    s.intervals=s.intervals.map((_,i)=>{
+      const el=document.getElementById(`iv-${s.id}-${i}`);
+      return el?Math.max(1,parseInt(el.value)||1):_;
+    });
+  });
+  saveSched();
+  const el=document.getElementById('sched-saved');
+  el.classList.remove('hidden');
+  setTimeout(()=>el.classList.add('hidden'),2000);
+}
+
+// DATA
 function exportData() {
-  const blob = new Blob([JSON.stringify({problems,intervals},null,2)],{type:'application/json'});
-  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
-  a.download = `lc-tracker-${formatDate(today())}.json`; a.click();
+  const blob=new Blob([JSON.stringify({problems,schedules},null,2)],{type:'application/json'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download=`lc-tracker-${formatDate(today())}.json`; a.click();
 }
 function importData() {
-  const input = document.createElement('input'); input.type = 'file'; input.accept = '.json';
-  input.onchange = e => {
-    const r = new FileReader();
-    r.onload = ev => {
+  const input=document.createElement('input'); input.type='file'; input.accept='.json';
+  input.onchange=e=>{
+    const r=new FileReader();
+    r.onload=ev=>{
       try {
-        const d = JSON.parse(ev.target.result);
-        if (d.problems) { problems = d.problems; save(); }
-        if (d.intervals) { intervals = d.intervals; localStorage.setItem('lc-intervals',JSON.stringify(intervals)); }
-        updateStats(); renderReview();
-        alert('Imported successfully!');
+        const d=JSON.parse(ev.target.result);
+        if (d.problems)  { problems=d.problems;   save();      }
+        if (d.schedules) { schedules=d.schedules; saveSched(); }
+        updateStats(); renderReview(); alert('Imported successfully!');
       } catch { alert('Invalid file'); }
     };
     r.readAsText(e.target.files[0]);
@@ -596,14 +639,12 @@ function importData() {
   input.click();
 }
 function clearData() {
-  if (!confirm('Delete ALL data? This cannot be undone.')) return;
-  problems = []; save(); updateStats(); renderReview();
+  if (!confirm('Delete ALL data? Cannot be undone.')) return;
+  problems=[]; save(); updateStats(); renderReview();
 }
 
-// ── CLOSE MODAL ON OVERLAY ──
-document.getElementById('modal').addEventListener('click', function(e) { if (e.target===this) closeModal(); });
+document.getElementById('modal').addEventListener('click',function(e){if(e.target===this)closeModal();});
 
-// ── INIT ──
 updateStats(); renderReview();
 </script>
 </body>
